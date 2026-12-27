@@ -13,7 +13,7 @@
 <body>
 <header class="site-header">
   <div class="wrap header-row">
-    <a class="brand" href="../index.html">Andy Wood</a>
+    <a class="brand" href="../">Andy Wood</a>
     <nav aria-label="Main">
       <input type="checkbox" id="nav-toggle" class="nav-toggle">
       <label for="nav-toggle" class="nav-button">Menu</label>
@@ -24,7 +24,7 @@
         <li><a href="../code/">Code</a></li>
         <li><a href="../data/">Data</a></li>
         <li><a href="../news/">News</a></li>
-        <li><a href="../team/">Team</a></li>
+        <li><a href="../team/">Teams</a></li>
         <li><a href="../contact/">Contact</a></li>
       </ul>
     </nav>
@@ -33,15 +33,76 @@
 
 <main class="wrap content">
   <h1>Research</h1>
-  <p>Edit these themes to match your current work.</p>
-<h2>Hydrological model calibration and emulation</h2>
-<p>Emulator-based and efficient calibration methods for large-domain hydrological and land-surface models.</p>
-<h2>Ensemble forcing and forecasting</h2>
-<p>Ensemble meteorological forcing, downscaling and bias correction, and their use in streamflow and water-supply forecasting.</p>
-<h2>Snow and mountain hydrology</h2>
-<p>Snow model structure, snow observations, and sensitivity of snow and runoff to climate.</p>
-<h2>Scientific computing for hydrology</h2>
-<p>Workflow tools, benchmarking, and machine-learning emulators for land and hydrology models.</p>
+  <div class="research">
+  <nav class="tabs" aria-label="Research areas"><a href="#flow-forecasting">Flow forecasting</a><a href="#drought">Drought</a><a href="#modeling">Modeling</a><a href="#meteorology">Meteorology</a><a href="#climate-impacts">Climate impacts</a><a href="#cryosphere">Cryosphere</a><a href="#international">International</a></nav>
+  <div class="panels">
+    <section class="panel" id="flow-forecasting">
+      <h2>Flow forecasting</h2>
+      <p>Seasonal-to-interannual streamflow and water-supply forecasting, ensemble and hybrid methods, and the testbeds and protocols used to evaluate forecast skill and support water management decisions.</p>
+      <h3>Representative papers</h3>
+      <ul class="papers"><li>Arnal, LA, MP Clark, A Pietroniro, V Vionnet, DR Casson, PH Whitfield, V Fortin, <strong>AW Wood</strong>, WJM Knoben, BW Newton, and C Walford, 2024. FROSTBYTE: a reproducible data-driven workflow for probabilistic seasonal streamflow forecasting in snow-fed river basins across North America, Hydrol. Earth Syst. Sci., 28, 4127–4155, <a href="https://doi.org/10.5194/hess-28-4127-2024">https://doi.org/10.5194/hess-28-4127-2024</a>, 2024.</li><li>Sturtevant, J, <strong>AW Wood</strong>, D Llewellyn, and L Barrett, 2026. Benchmarking analog and ensemble-based reservoir system inflow prediction strategies for seasonal water management and planning. <em>J. Amer. Wat. Res. Assoc.</em> (in press). <a href="https://doi.org/10.1111/1752-1688.70159">doi:10.1111/1752-1688.70159</a> preprint: <a href="https://eartharxiv.org/repository/view/11474/">https://eartharxiv.org/repository/view/11474/</a></li><li>Baker, SA, <strong>AW Wood</strong>, B Rajagopalan, J Prairie, C Jerla, E Zagona, RA Butler, R Smith, 2022, The Colorado River Basin Operational Prediction Testbed: a tool for improving water management through benchmarking seasonal to interannual forecasts of streamflow and reservoir system projections, <em>J. Amer. Water Res. Assn.</em>, <a href="https://doi.org/10.1111/1752-1688.13038">https://doi.org/10.1111/1752-1688.13038</a>.</li><li>Troin, M., Arsenault, R., <strong>Wood, A. W.</strong>, Brissette, F., &amp; Martel, J.-L., 2021. Generating ensemble streamflow forecasts: A review of methods and approaches over the past 40 years. <em>Water Resources Research</em>, 57, e2020WR028392. <a href="https://doi.org/10.1029/2020WR028392">https://doi.org/10.1029/2020WR028392</a></li><li><strong>Wood, AW</strong> and D.P. Lettenmaier, 2006, A testbed for new seasonal hydrologic forecasting approaches in the western U.S., <em>Bull. Amer. Met. Soc.</em> 87(12), 1699-1712, doi:10.1175/BAMS-87-12-1699.</li></ul>
+    </section>
+    <section class="panel" id="drought">
+      <h2>Drought</h2>
+      <p>Characterizing, monitoring and predicting hydrologic drought, including the roles of evaporative demand and temperature, and the prediction of flash drought.</p>
+      <h3>Representative papers</h3>
+      <ul class="papers"><li>Pendergrass, AG, GA Meehl, R Pulwarty, M Hobbins, A Hoell, A AghaKouchak, CJW Bonfils, AJE Gallant, M Hoerling, D Hoffmann, L Kaatz, F Lehner, D Llewellyn, P Mote, R Neale, JT Overpeck, A Sheffield, K Stahl, M Svoboda, MC Wheeler, <strong>AW Wood</strong>, CA Woodhouse, 2019, Flash droughts: High-impact events that present a new challenge for S2S prediction. <em>Nat. Clim. Change</em> 10, 191–199 (2020). <a href="https://doi.org/10.1038/s41558-020-0709-0">https://doi.org/10.1038/s41558-020-0709-0</a></li><li>Brunner, MI, DL Swain, E Gilleland, and <strong>AW Wood</strong>, 2020, The increasing importance of temperature as a driver of streamflow drought spatial extent. <em>Environ. Res. Lett. 16:02, 4038</em> <a href="https://doi.org/10.1088/1748-9326/abd2f0">https://doi.org/10.1088/1748-9326/abd2f0</a></li><li>Hobbins, M, <strong>AW Wood</strong>, D McEvoy, J Huntington, C Morton and J Verdin, 2016, The Evaporative Demand Drought Index: Part I – Linking Drought Evolution to Variations in Evaporative Demand, AMS <em>J. Hydromet. DOI:</em> <a href="http://dx.doi.org/10.1175/JHM-D-15-0121.1">http://dx.doi.org/10.1175/JHM-D-15-0121.1</a></li><li>Shukla, S. and <strong>AW Wood</strong>, 2008, Use of a standardized runoff index for characterizing hydrologic drought, <em>Geophys. Res. Lett.</em> 35, L02405, doi:10.1029/2007GL032487.</li><li>Andreadis, K.M., E.A. Clark, <strong>AW Wood</strong>, A.F. Hamlet, and D.P. Lettenmaier, 2005, 20th Century Drought in the Conterminous United States , <em>J. of Hydrometeorology</em> 6(6): 985-1001.</li></ul>
+    </section>
+    <section class="panel" id="modeling">
+      <h2>Modeling</h2>
+      <p>Process-based land and hydrology model structure, calibration and evaluation across large domains, including machine-learning emulators for parameter estimation.</p>
+      <h3>Representative papers</h3>
+      <ul class="papers"><li>Farahani, MA, <strong>AW Wood</strong>, G Tang, and N Mizukami, 2025. Calibrating a large-domain land/hydrology process model in the age of AI: the SUMMA CAMELS emulator experiments, <em>Hydrol. Earth Syst. Sci.</em>, 29, 4515–4537, <a href="https://doi.org/10.5194/hess-29-4515-2025">https://doi.org/10.5194/hess-29-4515-2025</a></li><li>Tang, G, <strong>AW Wood</strong>, and S Swenson, 2025. On AI-based large-sample emulators for land/hydrology model calibration and regionalization, <em>Water Resources Research</em>, 61, e2024WR039525. <a href="https://doi.org/10.1029/2024WR039525">https://doi.org/10.1029/2024WR039525</a></li><li>Clark, MP, B Nijssen, JD Lundquist, D Kavetski, DE Rupp, RA Woods, JE Freer, ED Gutmann, <strong>AW Wood</strong>, LD Brekke, JA. Arnold, DJ Gochis, and RM Rasmussen, 2015, A unified approach to hydrologic modeling: Part 1. Model structure, Wat. Res. Rsrch doi:10.1002/2015WR017198</li><li>Rakovec, O, N Mizukami, R Kumar, A Newman, S Thober, <strong>AW Wood</strong>, MP Clark, and L Samaniego, 2019. Diagnostic evaluation of large‐domain hydrologic models calibrated across the contiguous United States. Journal of Geophysical Research: Atmospheres, 2019; 124: 13991– 14007. <a href="https://doi.org/10.1029/2019JD030767">https://doi.org/10.1029/2019JD030767</a>.</li><li>Clark, MP, MFP Bierkens, L Samaniego, R Woods, R Uijlenhoet, K Bennett, V Pauwels, X Cai, <strong>AW Wood</strong>, and C Peters-Lidard. (2017). The evolution of process-based hydrologic models: Historical challenges and the collective quest for physical realism. Hydrology and Earth System Sciences. 21. 3427-3440. 10.5194/hess-21-3427-2017.</li></ul>
+    </section>
+    <section class="panel" id="meteorology">
+      <h2>Meteorology</h2>
+      <p>Ensemble and probabilistic meteorological forcing datasets, and the statistical and dynamical downscaling that carries forcing uncertainty into hydrologic simulations.</p>
+      <h3>Representative papers</h3>
+      <ul class="papers"><li>Tang, G, <strong>AW Wood</strong>, AJ Newman, PE Kirstetter, C Mueller, and C Frans, 2026. High-resolution ensemble precipitation and temperature datasets for CONUS based on a probabilistic geospatial estimation approach. <em>J. Hydrology</em> 134761, ISSN 0022-1694, <a href="https://doi.org/10.1016/j.jhydrol.2025.134761">https://doi.org/10.1016/j.jhydrol.2025.134761</a>.</li><li>Tang, G, <strong>AW Wood</strong>, AJ Newman, MP Clark, and SM Papalexiou, 2023. GPEP v1.0: a Geospatial Probabilistic Estimation Package to support Earth Science applications. <em>Geosci. Mod. Dev.</em> 17, 1153–1173, <a href="https://doi.org/10.5194/gmd-17-1153-2024">https://doi.org/10.5194/gmd-17-1153-2024</a></li><li>Tang, G. MP Clark, SM Papalexiou, AJ Newman, <strong>AW Wood</strong>, D Brunet and PH Whitfield, 2021. EMDNA: An Ensemble Meteorological Dataset for North America, Earth Syst. Sci. Data, 13, 3337–3362, <a href="https://doi.org/10.5194/essd-13-3337-2021">https://doi.org/10.5194/essd-13-3337-2021</a>.</li><li>Newman, AJ, MP Clark, J Craig, B Nijssen, <strong>AW Wood</strong>, E Gutmann, N Mizukami, L Brekke, and JR Arnold, 2015, Gridded Ensemble Precipitation and Temperature Estimates for the Contiguous United States, <em>J. Hydromet.</em>, doi: <a href="http://dx.doi.org/10.1175/JHM-D-15-0026.1">http://dx.doi.org/10.1175/JHM-D-15-0026.1</a></li><li>Gutmann, ED., JJ Hamman, MP Clark, T Eidhammer, <strong>AW Wood</strong>, JR Arnold, 2022. En-GARD: A statistical downscaling framework for the production and testing of large ensembles of climate projections. <em>AMS J. Hydromet.</em> <a href="https://doi.org/10.1175/JHM-D-21-0142.1">https://doi.org/10.1175/JHM-D-21-0142.1</a></li></ul>
+    </section>
+    <section class="panel" id="climate-impacts">
+      <h2>Climate impacts</h2>
+      <p>Hydrologic effects of climate change, uncertainty in projections, and the selection and use of climate model information for water resource planning.</p>
+      <h3>Representative papers</h3>
+      <ul class="papers"><li>Kim, H, F Lehner, K Dagon, D Lawrence, S Swenson, and <strong>AW Wood</strong>, 2026. Constraining climate model projections with observations amplifies future runoff declines. <em>Nature Comm. Earth &amp; Envir.</em> (accepted).</li><li>Currier, WR, <strong>AW Wood</strong>, N Mizukami, B Nijssen, JJ Hamman, and ED Gutmann, 2023. Vegetation Representation Influences Projected Streamflow Changes in the Colorado River Basin. <em>J. Hydrometeor.</em>, 24, 1291–1310, <a href="https://doi.org/10.1175/JHM-D-22-0143.1">https://doi.org/10.1175/JHM-D-22-0143.1</a>.</li><li>Mizukami, N, AJ Newman, JS Littell, TW Giambelluca, <strong>AW Wood</strong>, ED Gutmann, JJ Hamman, DR Gergel, B Nijssen, MP Clark, JR Arnold, 2022, New projections of 21st Century Climate and Hydrology for Alaska and Hawaiʻi, <em>Clim. Serv.</em> 27, 100312, <a href="https://doi.org/10.1016/j.cliser.2022.100312">https://doi.org/10.1016/j.cliser.2022.100312</a>.</li><li>Lehner, F, <strong>AW Wood</strong>, J Vano, D Lawrence, MP Clark, J Mankin, 2019, The potential to reduce uncertainties in regional water security projections with Earth System Models, <em>Nature Climate Change</em>, v. 9, 926–933, <a href="https://doi.org/10.1038/s41558-019-0639-x">https://doi.org/10.1038/s41558-019-0639-x</a>.</li><li>Barnett, T., D.W. Pierce, H. Hidalgo, C. Bonfils, B.D. Santer, T. Das, G. Bala, <strong>AW Wood</strong>, T. Nazawa, A. Mirin, D. Cayan, M. Dettinger, 2008, Human-induced changes in the hydrology of the western United States, <em>Science</em>, published online 31 Jan 2008, doi:10.1126/science.1152538.</li></ul>
+    </section>
+    <section class="panel" id="cryosphere">
+      <h2>Cryosphere</h2>
+      <p>Snow and mountain hydrology: benchmarking snow water equivalent, snow simulation and its meteorological uncertainty, and detection of snowpack change.</p>
+      <h3>Representative papers</h3>
+      <ul class="papers"><li>Casson, DR, G Tang, N Vásquez, <strong>AW Wood</strong>, and MP Clark, 2026. Propagating Meteorological Uncertainty in Physically Based Mountain Snow Simulations. <em>The Cryosphere</em>, 20, 5895–5940, <a href="https://doi.org/10.5194/tc-20-5895-2026">https://doi.org/10.5194/tc-20-5895-2026</a>.</li><li>Ritchie, E, <strong>AW Wood</strong>, R Johnson, A Marshall, J Sturtevant, D Liljestrand, and E Golitzin, 2026. Benchmarking Catchment-Scale Snow Water Equivalent Datasets and Models in the Western United States. <em>Cryosphere</em> [preprint], <a href="https://doi.org/10.5194/egusphere-2025-5514">https://doi.org/10.5194/egusphere-2025-5514</a></li><li>Koshkin, A, AM Marshall, and <strong>AW Wood</strong>, 2026. Parameters for post-wildfire snow hydrology: Looking beyond snow albedo and vegetation. <em>Wat. Res. Rsrch.</em> 62, e2026WR043508. <a href="https://doi.org/10.1029/2026WR043508">https://doi.org/10.1029/2026WR043508</a></li><li>Tang, G, MP Clark, WJM Knoben, J Liu, S Gharari, L Arnal, HE Beck, <strong>AW Wood</strong>, AJ Newman, SM Papalexiou, 2023. The impact of meteorological forcing uncertainty on hydrological modeling: A global analysis of cryosphere basins. <em>Wat. Res. Rsrch</em>, 59, e2022WR033767. <a href="https://doi">https://doi</a>. org/10.1029/2022WR033767</li><li>Pierce, D.W., T. Barnett, H. Hidalgo, T. Das, C. Bonfils, B.D. Santer, G. Bala, M. Dettinger, D. Cayan, A. Mirin, D., <strong>AW Wood</strong>, T. Nazawa, 2008, Attribution of Declining Western U.S. Snowpack to Human Effects, <em>J. Climate</em> v. 21, p. 6425-6444.</li></ul>
+    </section>
+    <section class="panel" id="international">
+      <h2>International</h2>
+      <p>Prediction and hydroclimate work beyond the United States, including seasonal forecasting in Europe, Central America and South America, and global-scale assessments.</p>
+      <h3>Representative papers</h3>
+      <ul class="papers"><li>Petry, I, FM Fan and <strong>AW Wood</strong>, 2025, Observed streamflow data shows El Niño–Southern Oscillation increases likelihood of extreme events in South America. <em>Nature Commun Earth Environ</em> 6, 699 (2025). <a href="https://doi.org/10.1038/s43247-025-02714-2">https://doi.org/10.1038/s43247-025-02714-2</a></li><li>Moulds, S, L Slater, L Arnal and <strong>AW Wood</strong>, 2025. Skilful probabilistic predictions of UK flood risk months ahead using a large-sample machine learning model trained on multimodel ensemble climate forecasts, Hydrol. Earth Syst. Sci., 29, 2393–2406, <a href="https://doi.org/10.5194/hess-29-2393-2025">https://doi.org/10.5194/hess-29-2393-2025</a> .</li><li>Crochemore L, L Arnal, J Bennett, F Pappenberger, MH Ramos, <strong>AW Wood</strong>, I Pechlivanidis, 2025, River system regimes to guide advances in forecasting seasonal streamflows in Europe, <em>Nature Nat. Haz.</em> (in review)</li><li>Tang, G., and coauthors including <strong>AW Wood</strong>, 2025: Uncertainty Hotspots in Global Hydrologic Modeling: The Impact of Precipitation and Temperature Forcings. <em>Bull. Amer. Meteor. Soc.</em>, 106, E146–E166, <a href="https://doi.org/10.1175/BAMS-D-24-0007.1">https://doi.org/10.1175/BAMS-D-24-0007.1</a>.</li><li>Maurer, E.P., J.C. Adam and <strong>AW Wood</strong>, 2009, Climate Model based consensus on the hydrologic impacts of climate change to the Rio Lempa basin of Central America, <em>Hydrol. Earth Syst. Sci.,</em> 13, 183-194.</li></ul>
+    </section>
+  </div>
+</div>
+<p>The complete list is on the <a href="../publications/">Publications</a> page.</p>
+<script>
+(function(){
+  var root=document.querySelector(".research"); if(!root) return;
+  var links=[].slice.call(root.querySelectorAll(".tabs a"));
+  var panels=[].slice.call(root.querySelectorAll(".panel"));
+  function show(id){
+    if(!document.getElementById(id)||!links.some(function(a){return a.getAttribute("href")==="#"+id;})) id=panels[0].id;
+    panels.forEach(function(p){p.hidden=(p.id!==id);});
+    links.forEach(function(a){
+      var on=a.getAttribute("href")==="#"+id;
+      if(on){a.setAttribute("aria-current","true");}else{a.removeAttribute("aria-current");}
+    });
+  }
+  root.classList.add("js");
+  links.forEach(function(a){a.addEventListener("click",function(e){
+    e.preventDefault(); var id=a.getAttribute("href").slice(1); show(id);
+    try{history.replaceState(null,"","#"+id);}catch(x){}
+  });});
+  window.addEventListener("hashchange",function(){show(location.hash.slice(1));});
+  show(location.hash.slice(1));
+})();
+</script>
 </main>
 
 <footer class="site-footer">

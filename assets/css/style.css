@@ -58,7 +58,7 @@ li{max-width:60rem}
 .theme p{margin-top:0}
 .theme h3{font-family:"Source Sans 3",system-ui,sans-serif;font-size:.95rem;font-weight:600;color:var(--muted);margin:1rem 0 .3rem}
 .papers{padding-left:1.1rem;margin:0}
-.papers li{margin:.25rem 0;line-height:1.2;font-size:.95rem}
+.papers li{margin:.25rem 0;font-size:.95rem}
 .themes-short{margin:0;padding:0}
 .themes-short dt{font-family:"Source Serif 4",Georgia,serif;font-weight:600;color:var(--river-dark);margin-top:1rem}
 .themes-short dd{margin:.1rem 0 0;padding-left:0}
@@ -112,6 +112,4 @@ li{max-width:60rem}
 .footer-base p{margin:0}
 @media (max-width:48rem){.footer-cols{grid-template-columns:1fr}}
 
-/* tighter list text */
-.pub-list li,.news-list li{line-height:1.2}
 .bio p:last-child{margin-bottom:.4rem}

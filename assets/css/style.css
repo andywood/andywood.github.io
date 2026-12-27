@@ -70,7 +70,7 @@ li{max-width:60rem}
 @media (max-width:42rem){.theme{grid-template-columns:1fr}.theme h2{margin-bottom:.5rem}}
 
 /* ---- teams table ---- */
-.team-table{border-collapse:collapse;width:100%;max-width:42rem;margin:.5rem 0 1.5rem}
+.team-table{border-collapse:collapse;width:100%;max-width:52rem;margin:.5rem 0 1.5rem}
 .team-table td{padding:.5rem .9rem .5rem 0;vertical-align:top;border-top:1px solid var(--rule)}
 .team-table tr:last-child td{border-bottom:1px solid var(--rule)}
 .team-table td.photo{width:7.5rem}
@@ -102,7 +102,7 @@ li{max-width:60rem}
 
 /* ---- footer (columns, in the style of the USask page) ---- */
 .site-footer{background:var(--river-dark);color:#d6e8ef;padding:1.2rem 0 .7rem;margin-top:.5rem}
-.footer-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem 2.5rem}
+.footer-cols{display:grid;grid-template-columns:repeat(2,minmax(0,26rem));gap:1.5rem 3rem}
 .site-footer h4{font-family:"Source Serif 4",Georgia,serif;font-size:1.05rem;color:#fff;margin:0 0 .5rem}
 .site-footer p,.site-footer li{max-width:none;margin:.3rem 0;font-size:.95rem}
 .site-footer ul{list-style:none;padding:0;margin:0}
@@ -127,3 +127,25 @@ li{max-width:60rem}
   .efforts td.fig{padding-right:0;padding-bottom:.4rem;border-bottom:0}
   .efforts td+td{border-top:0;padding-top:0}
 }
+
+/* ---- people: collaborators and orgs lists ---- */
+.collab{columns:2;column-gap:3rem;padding-left:1.2rem;max-width:none}
+.collab li{break-inside:avoid;margin:.15rem 0}
+.orgs{margin-top:1rem;padding-left:1.2rem}
+.orgs>li{margin:.4rem 0;font-weight:600}
+.orgs ul{font-weight:400;margin:.2rem 0 .4rem;padding-left:1.2rem}
+@media (max-width:42rem){.collab{columns:1}}
+
+/* ---- people: two-column photo grid ---- */
+.team-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2.5rem;margin:.5rem 0 1rem}
+.pr{display:flex;gap:.9rem;align-items:flex-start;padding:.6rem 0;border-top:1px solid var(--rule)}
+.pr img{flex:0 0 5rem;width:5rem;height:5rem;object-fit:cover;border-radius:4px;background:var(--glacier)}
+.pr p{margin:0}
+@media (max-width:42rem){.team-grid{grid-template-columns:1fr}}
+
+/* ---- home portrait ---- */
+.bio{display:flex;gap:1.4rem;align-items:flex-start}
+.bio-text{flex:1;min-width:0}
+.bio-text p:first-child{margin-top:.55rem}
+.portrait{flex:0 0 11rem;width:11rem;height:auto;margin:.55rem 0 0;border-radius:4px;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+@media (max-width:36rem){.bio{flex-direction:column}.portrait{flex:none;width:9rem}}

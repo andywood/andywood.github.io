@@ -158,3 +158,29 @@ li{max-width:60rem}
 .plinks{font-size:.9rem}
 
 .hero-caption{position:absolute;left:1rem;bottom:.45rem;z-index:1;color:#fff;font-style:italic;font-size:.85rem;text-shadow:0 1px 3px rgba(0,0,0,.7)}
+
+/* ---- people: jump bar and small touches ---- */
+.tba{color:var(--muted);font-style:italic}
+.pr img{object-position:center 20%}
+h2[id]{scroll-margin-top:1rem}
+
+/* ---- section headings with Back to top link ---- */
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
+.to-top{font-size:.85rem;white-space:nowrap}
+
+/* ---- people jump bar with logos ---- */
+.pub-list li.year{display:flex;justify-content:space-between;align-items:baseline;max-width:none}
+
+
+/* ---- people jump bar: blue spectrum, centered content ---- */
+.people-nav{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:.9rem 0 1.1rem;max-width:52rem}
+.people-nav a{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:.7rem;min-height:3.6rem;padding:.4rem .8rem;border-radius:4px;text-align:center;text-decoration:none;font-weight:600;letter-spacing:.02em;line-height:1.2}
+.people-nav a.c1{background:#0058c0;color:#fff}
+.people-nav a.c2{background:#09396c;color:#fff;border-bottom:5px solid #cc4628}
+.people-nav a.c3{background:#cfdce9;color:#21314d}
+.people-nav a img{display:block;height:2.6rem;width:auto;max-width:90%;object-fit:contain;background:#fff;padding:.3rem .6rem;border-radius:4px}
+.people-nav a:hover,.people-nav a:focus-visible{filter:brightness(1.12)}
+.people-nav a.c3:hover{filter:brightness(.96)}
+@media (max-width:42rem){.people-nav{grid-template-columns:1fr}}
+
+.people-nav a.c2 span{text-align:left;font-size:.95rem}

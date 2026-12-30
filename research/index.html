@@ -36,23 +36,55 @@
   <div class="panels">
     <section class="panel" id="forecasting">
       <h2>Forecasting</h2>
-      <p>Seasonal-to-interannual streamflow and water-supply forecasting, ensemble and hybrid methods, and the testbeds and protocols used to evaluate forecast skill and support water management decisions.</p>
+      <p>A central focus of my career has been on prediction -- in the sense of forecasting -- with early work building seasonal climate-informed forecast systems for hydrology and later expanding to short- and medium-range, and particularly focusing on ensembles, uncertainty attribution, and predictability. S2S climate prediction has also been an interest. Several recent and initial efforts are summarized below.</p>
       <table class="efforts">
       <tbody>
         <tr>
-          <td class="fig"><img src="../assets/img/research/placeholder.svg" alt="Figure for effort 1 (placeholder)"></td>
+          <td class="fig"><img src="../assets/img/research/pnw_fcst.png" alt="Figure for Exploring Over-The-Loop forecasting with an experimental real-time prediction system for the Pacific Northwest"></td>
           <td>
-            <h3 class="effort-title">Effort title 1</h3>
-            <p>A few sentences describing this effort: the question, the approach and the main result. Replace this text.</p>
-            <p><a href="#">Paper</a> &middot; <a href="#">Code</a> &middot; <a href="#">Data</a></p>
+            <h3 class="effort-title">Exploring Over-The-Loop forecasting with an experimental real-time prediction system for the Pacific Northwest</h3>
+            <p>With guidance from USACE, NCAR has been developing an experimental operational hydrologic forecasting system for the Columbia River basin of the Pacific Northwest. The system runs in real-time on NCAR HPC, is based on process-oriented hydrologic modeling (over 10K watersheds) – i.e., a calibrated SUMMA hydrologic model and MizuRoute channel routing model -- to provide ensemble flood forecasts for short to medium range lead times, as well as seasonal streamflow and water supply forecasts up to a 1-year lead time. An ensemble meteorological forcing analysis is used to initialize the model states, while ensemble meteorological forecasts from GEFS, sub-seasonal-to-seasonal (S2S) climate forecasts and ESP are used to drive future flow predictions. The core goal of the system is to demonstrate the viability of over-the-loop hydrologic forecasting, while testing methods for model calibration, ensemble initialization, data assimilation, downscaling of NWP, S2S climate forecast use, post-processing, and hindcasting.</p>
+            <p class="contrib"><strong>Contributors/Sponsors:</strong> Josh Sturtevant, Naoki Mizukami, Jane Harrell, Chanel Mueller (and US Army Corps of Engineers collaborators/personnel), Chris Frans</p>
           </td>
         </tr>
         <tr>
-          <td class="fig"><img src="../assets/img/research/placeholder.svg" alt="Figure for effort 2 (placeholder)"></td>
+          <td class="fig"><img src="../assets/img/research/sacmet_proj.jpg" alt="Figure for Downscaling sub-seasonal to seasonal (S2S) climate forecasts to support seasonal operational water temperature prediction in the Sacramento River basin"></td>
           <td>
-            <h3 class="effort-title">Effort title 2</h3>
-            <p>A few sentences describing this effort: the question, the approach and the main result. Replace this text.</p>
-            <p><a href="#">Paper</a> &middot; <a href="#">Code</a> &middot; <a href="#">Data</a></p>
+            <h3 class="effort-title">Downscaling sub-seasonal to seasonal (S2S) climate forecasts to support seasonal operational water temperature prediction in the Sacramento River basin</h3>
+            <p>This Reclamation-sponsored project focused on assessing and identifying avenues to improve Reclamation’s current temperature modeling use of seasonal climate predictions to develop meteorological inputs for operational seasonal water temperature prediction in the Sacramento River. The starting point was Reclamation’s existing approach for using the NOAA Local 3-Month Temperature Outlook (L3MTO) product via an analog-resampling downscaling method, which was introduced in 2006 by Levi Brekke. The spreadsheet tools were converted to Python scripts (later adopted by Reclamation for operational use), which made hindcast analyses feasible, reproducible, and also facilitated analysis of alternative inputs and variations. The scripts were used to test and demonstrate several variations on the approach, including using S2S climate forecasts from other sources. The project also developed California-wide ensemble 2-km surface meteorological forcings and a prototype SUMMA-RBM stream temperature simulation, though these were left as a starting point for potential future projects.</p>
+            <p class="contrib"><strong>Contributors/Sponsors:</strong> Randi Field, Mechele Pacheco, Donna Garcia, Yifan Cheng and Andy Newman</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="fig"><img src="../assets/img/research/upper_colo.png" alt="Figure for Enhancing Ensemble Seasonal Streamflow Forecasts in The Upper Colorado River Basin Using Multi-Model Climate Forecasts"></td>
+          <td>
+            <h3 class="effort-title">Enhancing Ensemble Seasonal Streamflow Forecasts in The Upper Colorado River Basin Using Multi-Model Climate Forecasts</h3>
+            <p>In the Colorado River Basin (CRB), ensemble streamflow prediction (ESP) reservoir inflow forecasts drive operational planning models that project future reservoir system conditions (e.g., for Lakes Mead, Powell, and smaller reservoirs). ESP forecasts represent future seasonal climate using an ensemble of historical meteorological sequences (e.g., temperature, precipitation), but do not traditionally leverage real-time S2S climate forecasts. We explored incorporating climate forecasts into ESP through variations on an ESP trace weighting approach, focusing on Colorado River unregulated inflows forecasts to Lake Powell. The k-nearest neighbors (kNN) technique is employed using North American Multi-Model Ensemble (NMME) one- and three-month temperature and precipitation forecasts, and preceding three-month historical streamflow, as weighting factors. We found in general that climate-informed forecasts add greater marginal skill in late winter and early spring, and that more spatially granular disaggregated-basin use of climate forecasts improves skill over the basin-wide method at most lead times. This work was sponsored in part by the NOAA MAPP program and was a PhD paper effort for Sarah Baker (CU/CADWES).</p>
+            <p class="keypaper"><strong>Key paper / website:</strong> Baker, SA, B Rajagopalan, <strong>AW Wood</strong>, 2021. Enhancing Ensemble Seasonal Streamflow Forecasts in The Upper Colorado River Basin Using Multi-Model Climate Forecasts, J. AWRA 57 (6): 906–922. <a href="https://doi.org/10.1111/1752-1688.12960">https://doi.org/10.1111/1752-1688.12960</a>.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="fig"><img src="../assets/img/research/placeholder.svg" alt="Figure for Benchmarking analog and ensemble-based seasonal forecasting strategies for water management in the Upper Rio Grande basin (placeholder)"></td>
+          <td>
+            <h3 class="effort-title">Benchmarking analog and ensemble-based seasonal forecasting strategies for water management in the Upper Rio Grande basin</h3>
+            <p><em>Description to come.</em></p>
+            
+          </td>
+        </tr>
+        <tr>
+          <td class="fig"><img src="../assets/img/research/placeholder.svg" alt="Figure for Quantifying streamflow forecast skill elasticity to initial condition and climate prediction skill. (placeholder)"></td>
+          <td>
+            <h3 class="effort-title">Quantifying streamflow forecast skill elasticity to initial condition and climate prediction skill.</h3>
+            <p><em>Description to come.</em></p>
+            
+          </td>
+        </tr>
+        <tr>
+          <td class="fig"><img src="../assets/img/research/placeholder.svg" alt="Figure for Long Range Experimental Hydrologic Forecasting for the Eastern U.S. (placeholder)"></td>
+          <td>
+            <h3 class="effort-title">Long Range Experimental Hydrologic Forecasting for the Eastern U.S.</h3>
+            <p><em>Description to come.</em></p>
+            <p class="keypaper"><strong>Key paper / website:</strong> <strong>Wood, AW</strong>, Maurer, E.P., Kumar, A. and D.P. Lettenmaier, 2002. Long Range Experimental Hydrologic Forecasting for the Eastern U.S., J. Geophys. Res., 107(D20), <a href="https://doi.org/10.1029/2001JD000659">doi:10.1029/2001JD000659</a></p>
           </td>
         </tr>
       </tbody>
@@ -62,23 +94,47 @@
     </section>
     <section class="panel" id="testbeds">
       <h2>Testbeds</h2>
-      <p>Testbeds and benchmarking protocols that evaluate hydrologic prediction systems and models against common data and metrics, so that methods can be compared fairly and carried into operations.</p>
+      <p>As methods, models and datasets in hydrology proliferate (especially those related to forecasting), the field needs standardized, rigorous testbeds that enable validation against common datasets and metrics so that new advances can be benchmarked, both across existing alternatives as well as over time, to track progress.</p>
       <table class="efforts">
       <tbody>
         <tr>
-          <td class="fig"><img src="../assets/img/research/placeholder.svg" alt="Figure for effort 1 (placeholder)"></td>
+          <td class="fig"><img src="../assets/img/research/placeholder.svg" alt="Figure for The CIROH Hydrologic Prediction Testbed project (HydrometBench) (placeholder)"></td>
           <td>
-            <h3 class="effort-title">Effort title 1</h3>
-            <p>A few sentences describing this effort: the question, the approach and the main result. Replace this text.</p>
-            <p><a href="#">Paper</a> &middot; <a href="#">Code</a> &middot; <a href="#">Data</a></p>
+            <h3 class="effort-title">The CIROH Hydrologic Prediction Testbed project (HydrometBench)</h3>
+            <p><em>Description to come.</em></p>
+            
           </td>
         </tr>
         <tr>
-          <td class="fig"><img src="../assets/img/research/placeholder.svg" alt="Figure for effort 2 (placeholder)"></td>
+          <td class="fig"><img src="../assets/img/research/placeholder.svg" alt="Figure for The Colorado River Basin Operational Prediction Testbed (placeholder)"></td>
           <td>
-            <h3 class="effort-title">Effort title 2</h3>
-            <p>A few sentences describing this effort: the question, the approach and the main result. Replace this text.</p>
-            <p><a href="#">Paper</a> &middot; <a href="#">Code</a> &middot; <a href="#">Data</a></p>
+            <h3 class="effort-title">The Colorado River Basin Operational Prediction Testbed</h3>
+            <p><em>Description to come.</em></p>
+            <p class="keypaper"><strong>Key paper / website:</strong> Baker, SA, <strong>AW Wood</strong>, B Rajagopalan, J Prairie, C Jerla, E Zagona, RA Butler, R Smith, 2022, The Colorado River Basin Operational Prediction Testbed: a tool for improving water management through benchmarking seasonal to interannual forecasts of streamflow and reservoir system projections, J. Amer. Water Res. Assn., <a href="https://doi.org/10.1111/1752-1688.13038">https://doi.org/10.1111/1752-1688.13038</a>.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="fig"><img src="../assets/img/research/placeholder.svg" alt="Figure for An Evaluation Protocol for Seasonal Water Supply Forecasting in the Western U.S. (placeholder)"></td>
+          <td>
+            <h3 class="effort-title">An Evaluation Protocol for Seasonal Water Supply Forecasting in the Western U.S.</h3>
+            <p><em>Description to come.</em></p>
+            
+          </td>
+        </tr>
+        <tr>
+          <td class="fig"><img src="../assets/img/research/placeholder.svg" alt="Figure for Benchmarking Catchment-Scale Snow Water Equivalent Datasets and Models in the Western United States (placeholder)"></td>
+          <td>
+            <h3 class="effort-title">Benchmarking Catchment-Scale Snow Water Equivalent Datasets and Models in the Western United States</h3>
+            <p><em>Description to come.</em></p>
+            
+          </td>
+        </tr>
+        <tr>
+          <td class="fig"><img src="../assets/img/research/placeholder.svg" alt="Figure for A testbed for new seasonal hydrologic forecasting approaches in the western US (placeholder)"></td>
+          <td>
+            <h3 class="effort-title">A testbed for new seasonal hydrologic forecasting approaches in the western US</h3>
+            <p><em>Description to come.</em></p>
+            <p class="keypaper"><strong>Key paper / website:</strong> <strong>Wood, AW</strong> and D.P. Lettenmaier, 2006, A testbed for new seasonal hydrologic forecasting approaches in the western U.S., Bull. Amer. Met. Soc. 87(12), 1699-1712, <a href="https://doi.org/10.1175/BAMS-87-12-1699">doi:10.1175/BAMS-87-12-1699</a></p>
           </td>
         </tr>
       </tbody>
@@ -96,7 +152,7 @@
           <td>
             <h3 class="effort-title">Standardized Runoff Index (SRI)</h3>
             <p>The Standardized Runoff Index (SRI) is one of the first drought indices purely focused on hydrology, and was designed to represent the implications of current hydrologic moisture states for current and upcoming drought conditions. It was based on the statistical multi-period formulation of the SPI (for precipitation), as applied to spatially distributed runoff outputs from macroscale hydrological modeling.</p>
-            <p class="keypaper"><strong>Key paper / website:</strong> Shukla, S and <strong>AW Wood</strong>, 2008, Use of a standardized runoff index for characterizing hydrologic drought, Geophys. Res. Lett. 35, L02405, <a href="https://doi.org/10.1029/2007GL032487">doi:10.1029/2007GL032487</a></p>
+            <p class="keypaper"><strong>Key paper / website:</strong> Shukla, S and <strong>AW Wood</strong>, 2008, Use of a standardized runoff index for characterizing hydrologic drought, Geophys. Res. Lett. 35, L02405, <a href="https://doi.org/10.1029/2007GL032487">doi:10.1029/2007GL032487</a></p><p class="keypaper"><strong>Key link:</strong> <a href="https://www.cpc.ncep.noaa.gov/products/Drought/Monitoring/sri3.shtml">https://www.cpc.ncep.noaa.gov/products/Drought/Monitoring/sri3.shtml</a></p>
           </td>
         </tr>
         <tr>
@@ -104,21 +160,21 @@
           <td>
             <h3 class="effort-title">Evaporative Demand Drought Index (EDDI)</h3>
             <p>The Evaporative Demand Drought Index (EDDI) is a drought index designed to leveraging the complementarity concept of evapotranspiration, which yields insights on rapidly changing coupled conditions of near surface atmospheric and hydrologic/land surface conditions. It was also based on the statistical multi-period formulation of the SPI (for precipitation), as applied to spatially distributed surface meteorological conditions, originally derived from the NLDAS-2 dataset.</p>
-            <p class="keypaper"><strong>Key paper / website:</strong> Hobbins, M, <strong>AW Wood</strong>, D McEvoy, J Huntington, C Morton and J Verdin, 2016, The Evaporative Demand Drought Index: Part I – Linking Drought Evolution to Variations in Evaporative Demand, AMS J. Hydromet. DOI: <a href="http://dx.doi.org/10.1175/JHM-D-15-0121.1">http://dx.doi.org/10.1175/JHM-D-15-0121.1</a></p>
+            <p class="keypaper"><strong>Key paper / website:</strong> Hobbins, M, <strong>AW Wood</strong>, D McEvoy, J Huntington, C Morton and J Verdin, 2016, The Evaporative Demand Drought Index: Part I – Linking Drought Evolution to Variations in Evaporative Demand, AMS J. Hydromet. DOI: <a href="http://dx.doi.org/10.1175/JHM-D-15-0121.1">http://dx.doi.org/10.1175/JHM-D-15-0121.1</a></p><p class="keypaper"><strong>Key link:</strong> <a href="https://www.cpc.ncep.noaa.gov/products/Drought/eddi/">https://www.cpc.ncep.noaa.gov/products/Drought/eddi/</a></p>
           </td>
         </tr>
         <tr>
-          <td class="fig"><img src="../assets/img/research/placeholder.svg" alt="Figure for Experimental Surface Water Monitor (U. Washington) (placeholder)"></td>
+          <td class="fig"><img src="../assets/img/research/placeholder.svg" alt="Figure for Experimental US Surface Water Monitor (placeholder)"></td>
           <td>
-            <h3 class="effort-title">Experimental Surface Water Monitor (U. Washington)</h3>
+            <h3 class="effort-title">Experimental US Surface Water Monitor</h3>
             <p><em>Description to come.</em></p>
             
           </td>
         </tr>
         <tr>
-          <td class="fig"><img src="../assets/img/research/placeholder.svg" alt="Figure for Experimental Washington State Drought Monitor (placeholder)"></td>
+          <td class="fig"><img src="../assets/img/research/placeholder.svg" alt="Figure for Experimental Washington State drought monitor (placeholder)"></td>
           <td>
-            <h3 class="effort-title">Experimental Washington State Drought Monitor</h3>
+            <h3 class="effort-title">Experimental Washington State drought monitor</h3>
             <p><em>Description to come.</em></p>
             
           </td>
